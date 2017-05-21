@@ -7,6 +7,6 @@
 <context id="mysqlTables" targetRuntime="MyBatis3">
 <!-- 如下语句增加lambok支持 -->
 <property name="islambok" value="true"/>
-.....
+
 </context>
 `
